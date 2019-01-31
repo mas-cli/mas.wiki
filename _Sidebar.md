@@ -1,7 +1,7 @@
 - [Home](Home)
 - Usage
   - Commands
-    - [`account`](Commands-account)
+    - [`account`](Commands:-account)
     - [`help`](Commands-help)
     - [`home`](Commands-home)
     - [`info`](Commands-info)
