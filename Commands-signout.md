@@ -1,0 +1,1 @@
+Sign out of the Mac App Store
