@@ -15,3 +15,5 @@ With no args (or the placeholder `appstore` value), opens the MAS app to the def
 $ mas open
 $ mas open appstore
 ```
+
+![Mac App Store landing page](/mas-cli/mas/wiki/images/mas-home.png)
