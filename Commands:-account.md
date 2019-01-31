@@ -1,1 +1,0 @@
-Prints the primary account Apple ID
