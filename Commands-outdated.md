@@ -1,0 +1,1 @@
+Lists pending updates from the Mac App Store
