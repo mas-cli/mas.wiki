@@ -20,4 +20,4 @@
     - [`version`](/mas-cli/mas/wiki/Commands-version)
 - Development
   - [Command Arguments](/mas-cli/mas/wiki/Command-Arguments)
-  - [Homebrew Formula]
+  - [Homebrew Formula](/mas-cli/mas/wiki/Homebrew-Formula)
