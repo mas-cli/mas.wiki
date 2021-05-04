@@ -13,7 +13,7 @@
    - This will update the generated `Sources/MasKit/Package.swift` file (not tracked in git).
    - Run `swift run mas version` to validate.
 1. Update the Homebrew formula in `Homebrew/mas*.rb`
-   - Update the `tag` field with the same tag name you created above.  
-     Example: `tag:      "v1.8.1",`
-   - Update the `revision` field with the hash that the tag points to. Use command: `git rev-list -n 1 v1.8.1`  
-     Example: `revision: "23a36b4555f5625fe29915b31b8b101064452dca"`
+   1. Update the `tag` field with the same tag name you created above.  
+      Example: `tag:      "v1.8.1",`
+   1. Update the `revision` field with the hash that the tag points to. Use command: `git rev-list -n 1 v1.8.1`  
+      Example: `revision: "23a36b4555f5625fe29915b31b8b101064452dca"`
