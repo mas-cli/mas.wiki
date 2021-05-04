@@ -26,4 +26,5 @@ Welcome to the mas wiki!
 
 - [Command Arguments](/mas-cli/mas/wiki/Command-Arguments)
 - [Homebrew Formula](/mas-cli/mas/wiki/Homebrew-Formula)
+- [Release Process](/mas-cli/mas/wiki/Release-Process)
 
