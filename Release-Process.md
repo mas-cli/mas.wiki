@@ -15,6 +15,9 @@
 1. Run the `script/build` script.
    - This generates the `.build/apple/Products/Release/mas` binary
 1. Run the `script/archive` script.
+   - This generates the `.build/mas.zip`file
+1. Run the `script/package` script.
+   - This generates the `.build/mas.pkg` installer package
 
 # Homebrew
 
