@@ -6,7 +6,7 @@
    - Set the release title using the format: `v<version>: <emoji?> <subject>` (e.g. `v1.8.1: 📼 Fix outdated & upgrade commands`)
 1. Click the "Publish release" button
 
-# Build
+# Installer Package
 
 1. Pull the new tag from mas repo
 1. Run the `script/version` script.
@@ -36,3 +36,7 @@
    1. Update the `revision` field with the hash that the tag points to. Use command: `git rev-list -n 1 v1.8.1`  
       Example: `revision: "23a36b4555f5625fe29915b31b8b101064452dca"`
 1. Create a pull request with your change, following the Homebrew [contribution guidelines](https://github.com/Homebrew/homebrew-core/blob/HEAD/CONTRIBUTING.md).
+
+# MacPorts
+
+* TBD. Currently maintained by a [third party](https://ports.macports.org/port/mas/).
