@@ -12,20 +12,27 @@
 1. Run the `script/version` script.
    - This will update the generated `Sources/MasKit/Package.swift` file (not tracked in git).
    - Run `swift run mas version` to validate.
-1. Run the `script/build` script.
-   - This generates the `.build/apple/Products/Release/mas` binary
-1. Run the `script/archive` script.
-   - This generates the `.build/mas.zip`file
-1. Run the `script/package` script.
+1. Run the `script/build_artifacts` script.
    - This generates the `.build/mas.pkg` installer package
+1. Edit the release on GitHub and upload the `.build/mas.pkg` asset.
 
-# Homebrew
+# Homebrew ([custom tap](https://github.com/mas-cli/homebrew-tap))
 
-1. Update the Homebrew formula in `Homebrew/mas*.rb`
+1. Edit the Homebrew formula in [`Formula/mas.rb`](https://github.com/mas-cli/homebrew-tap/blob/master/Formula/mas.rb)
    1. Update the `tag` field with the same tag name you created above.  
       Example: `tag:      "v1.8.1",`
    1. Update the `revision` field with the hash that the tag points to. Use command: `git rev-list -n 1 v1.8.1`  
       Example: `revision: "23a36b4555f5625fe29915b31b8b101064452dca"`
-1. Commit the changes to the Homebrew formula into a new topic branch. This will serve as a reference as you update Homebrew.
+   1. Update the `root_url` field with the new tag.
+1. Run the `script/bottle` script. This generates bottles for the custom tap.
+1. Update the hashes in `Formula/mas.rb` with the output of `shasum -a 256 .build/mas-*.bottle.tar.gz`.
+1. Edit the release on GitHub and upload the `.build/mas-*.bottle.tar.gz` assets for the custom Homebrew tap.
 
+# Homebrew ([core](https://github.com/Homebrew/homebrew-core))
 
+1. Edit the Homebrew formula in [`Formula/mas.rb`](https://github.com/Homebrew/homebrew-core/blob/master/Formula/mas.rb)
+   1. Update the `tag` field with the same tag name you created above.  
+      Example: `tag:      "v1.8.1",`
+   1. Update the `revision` field with the hash that the tag points to. Use command: `git rev-list -n 1 v1.8.1`  
+      Example: `revision: "23a36b4555f5625fe29915b31b8b101064452dca"`
+1. Create a pull request with your change, following the Homebrew [contribution guidelines](https://github.com/Homebrew/homebrew-core/blob/HEAD/CONTRIBUTING.md).
