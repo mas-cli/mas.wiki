@@ -3,6 +3,7 @@
 1. Decide on the new version using [Semantic Versioning](https://semver.org)
 1. Edit the ["Draft" release](https://github.com/mas-cli/mas/releases)
    - Set the tag name using the format: `v<version>` (e.g. `v1.2.3`)
+      - This is harder now since GitHub will automatically generate a tag like "untagged-####"
    - Set the release title using the format: `v<version>: <emoji?> <subject>` (e.g. `v1.8.1: 📼 Fix outdated & upgrade commands`)
 1. Click the "Publish release" button
 
