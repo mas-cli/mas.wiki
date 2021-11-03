@@ -27,8 +27,8 @@
    1. Update the `root_url` field with the new tag.  
       Example: `root_url "https://github.com/mas-cli/mas/releases/download/v1.8.1"`
 1. Run the `script/bottle` script. This generates bottles for the custom tap.
-1. Update the hashes in `Formula/mas-tap.rb` with the output of `shasum -a 256 .build/mas-*.bottle.tar.gz`.
-1. Edit the release on GitHub and upload the `.build/mas-*.bottle.tar.gz` assets for the custom Homebrew tap.
+1. Update the hashes in `Formula/mas-tap.rb` with the output of `shasum -a 256 .build/build/mas-*.bottle.tar.gz`.
+1. Edit the release on GitHub and upload the `.build/build/mas-*.bottle.tar.gz` assets for the custom Homebrew tap.
 
 # Homebrew ([core](https://github.com/Homebrew/homebrew-core))
 
