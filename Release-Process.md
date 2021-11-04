@@ -13,19 +13,18 @@
 
 # Homebrew ([custom tap](https://github.com/mas-cli/homebrew-tap))
 
-1. Edit the Homebrew formula in the [`homebrew-tap`](https://github.com/mas-cli/homebrew-tap/blob/master/Formula/mas.rb) repository.
+1. Tap the custom tap: `brew tap mas-cli/tap`
+1. Edit the custom tap formula at `$HOMEBREW_PREFIX/Library/Taps/mas-cli/homebrew-tap/Formula/mas.rb`.
    1. Update the `tag` field with the same tag name you created above.  
       Example: `tag:      "v1.8.1",`
    1. Update the `revision` field with the hash that the tag points to. Use command: `git rev-list -n 1 v1.8.1`  
       Example: `revision: "23a36b4555f5625fe29915b31b8b101064452dca"`
    1. Update the `root_url` field with the new tag.  
       Example: `root_url "https://github.com/mas-cli/mas/releases/download/v1.8.1"`
-   1. Commit your change and push it to GitHub.
 1. Run the `script/bottle` script. This generates bottles for the custom tap.
-1. Update the hashes in [`homebrew-tap`](https://github.com/mas-cli/homebrew-tap/blob/master/Formula/mas.rb) repository with the output of `shasum -a 256 .build/bottles/mas-*.bottle.tar.gz`.
+1. Update the hashes in the formula with the output of `shasum -a 256 .build/bottles/mas-*.bottle.tar.gz`.
 1. Edit the release on GitHub and upload the `.build/bottles/mas-*.bottle.tar.gz` assets for the custom Homebrew tap.
-
-Note that during this process, until it is completed, users of the custom tap will be unable to install or update from bottles. Care should be taken to complete the process as quickly as reasonable.
+1. Commit your changes in `$HOMEBREW_PREFIX/Library/Taps/mas-cli/homebrew-tap` and push to GitHub.
 
 # MacPorts
 
