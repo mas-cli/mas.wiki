@@ -35,6 +35,8 @@
 1. Update the hashes in [`homebrew-tap`](https://github.com/mas-cli/homebrew-tap/blob/master/Formula/mas.rb) repository with the output of `shasum -a 256 .build/bottles/mas-*.bottle.tar.gz`.
 1. Edit the release on GitHub and upload the `.build/bottles/mas-*.bottle.tar.gz` assets for the custom Homebrew tap.
 
+Note that during this process, until it is completed, users of the custom tap will be unable to install or update from bottles. Care should be taken to complete the process as quickly as reasonable.
+
 # MacPorts
 
 * TBD. Currently maintained by a [third party](https://ports.macports.org/port/mas/).
