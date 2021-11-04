@@ -33,7 +33,7 @@ Note that during this process, until it is completed, users of the custom tap wi
 
 # Installer Package
 
-1. Pull the new tag from mas repo
+1. Fetch the new release tag from GitHub: `git fetch --tags`
 1. Run the `script/version` script.
    - This will update the generated `Sources/MasKit/Package.swift` file (not tracked in git).
    - Run `swift run mas version` to validate.
