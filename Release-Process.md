@@ -32,12 +32,7 @@
 
 # Homebrew ([core](https://github.com/Homebrew/homebrew-core))
 
-1. Edit the Homebrew formula in [`Formula/mas.rb`](https://github.com/Homebrew/homebrew-core/blob/master/Formula/mas.rb)
-   1. Update the `tag` field with the same tag name you created above.  
-      Example: `tag:      "v1.8.1",`
-   1. Update the `revision` field with the hash that the tag points to. Use command: `git rev-list -n 1 v1.8.1`  
-      Example: `revision: "23a36b4555f5625fe29915b31b8b101064452dca"`
-1. Create a pull request with your change, following the Homebrew [contribution guidelines](https://github.com/Homebrew/homebrew-core/blob/HEAD/CONTRIBUTING.md).
+1. After creating the tagged release in GitHub, `brew bump-formula-pr mas --tag=v1.8.1`.
 
 # MacPorts
 
