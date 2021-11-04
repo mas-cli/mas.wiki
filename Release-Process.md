@@ -7,16 +7,6 @@
    - Set the release title using the format: `v<version>: <emoji?> <subject>` (e.g. `v1.8.1: 📼 Fix outdated & upgrade commands`)
 1. Click the "Publish release" button
 
-# Installer Package
-
-1. Pull the new tag from mas repo
-1. Run the `script/version` script.
-   - This will update the generated `Sources/MasKit/Package.swift` file (not tracked in git).
-   - Run `swift run mas version` to validate.
-1. Run the `script/build_artifacts` script.
-   - This generates the `.build/mas.pkg` installer package
-1. Edit the release on GitHub and upload the `.build/mas.pkg` asset.
-
 # Homebrew ([core](https://github.com/Homebrew/homebrew-core))
 
 1. After creating the tagged release in GitHub, `brew bump-formula-pr mas --tag=v1.8.1`.
@@ -40,3 +30,13 @@ Note that during this process, until it is completed, users of the custom tap wi
 # MacPorts
 
 * TBD. Currently maintained by a [third party](https://ports.macports.org/port/mas/).
+
+# Installer Package
+
+1. Pull the new tag from mas repo
+1. Run the `script/version` script.
+   - This will update the generated `Sources/MasKit/Package.swift` file (not tracked in git).
+   - Run `swift run mas version` to validate.
+1. Run the `script/build_artifacts` script.
+   - This generates the `.build/mas.pkg` installer package
+1. Edit the release on GitHub and upload the `.build/mas.pkg` asset.
